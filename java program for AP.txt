@@ -1,0 +1,51 @@
+import java.util.*;
+class AP
+{
+    public static void main(String args[])
+    {
+    int a,d,sum,ap,b=1,n,ch,t,c=0,x;
+    Scanner ob=new Scanner(System.in);
+    System.out.println("Enter 1 for an AP series \n Enter 2 to get the common difference \n Enter 3 for the sum of certain number of terms");
+    ch=ob.nextInt();
+    switch(ch)
+    {
+        case 1: 
+            System.out.println("Enter the first term");
+            a=ob.nextInt();
+            System.out.println("Enter the common difference");
+            d=ob.nextInt();
+            System.out.println("Enter the number of terms needed");
+            n=ob.nextInt();
+            System.out.print("AP="+a);
+            c=d;
+            while(b<n)
+            {
+                t=a+c;
+                c=c+d;
+                System.out.print(","+t);
+                b=b+1;
+            }
+            break;
+        case 2:
+                System.out.println("Enter the first term");
+                a=ob.nextInt();
+                System.out.println("Enter the second term");
+                x=ob.nextInt();
+                d=x-a;
+                System.out.println("The common difference is "+ d);
+                break;
+        case 3:
+            System.out.println("Enter the first term");
+            a=ob.nextInt();
+            System.out.println("Enter the common difference");
+            d=ob.nextInt();
+            System.out.println("Enter the number of terms");
+            n=ob.nextInt();
+            sum=((2*a)+(n-1)*d)*n/2;
+            System.out.println("The sum of first "+n+" terms of the AP is "+sum);
+            break;
+            default:
+            System.out.println("Wrong input");
+            }
+    }
+}
